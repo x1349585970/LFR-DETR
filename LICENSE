@@ -1,0 +1,10 @@
+GNU Affero General Public License v3.0 or later
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+This project is released under the GNU Affero General Public License v3.0
+or later because it builds on and adapts Ultralytics RT-DETR components that
+are distributed under the AGPL-3.0 license.
+
+Full license text:
+https://www.gnu.org/licenses/agpl-3.0.html

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lfr-detr"
+version = "0.1.0"
+description = "LFR-DETR with HFABlock, BPGSB, MBRConv, and SQAL."
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+license = { text = "AGPL-3.0-or-later" }
+dependencies = [
+    "numpy>=1.22.2",
+    "opencv-python>=4.8.0",
+    "pillow>=10.0.0",
+    "prettytable>=3.9.0",
+    "pyyaml>=5.3.1",
+    "torch>=1.8.0",
+    "torchvision>=0.9.0",
+    "tqdm>=4.66.0",
+    "ultralytics>=8.0.0",
+]
+
+[project.optional-dependencies]
+coco = [
+    "pycocotools>=2.0.8",
+    "tidecv>=1.0.1",
+]
+visualization = [
+    "grad-cam>=1.5.4",
+    "matplotlib>=3.8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["lfr_detr*"]

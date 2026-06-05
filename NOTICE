@@ -1,0 +1,7 @@
+LFR-DETR includes a minimal runtime integration for Ultralytics RT-DETR.
+
+Ultralytics components are distributed under the AGPL-3.0 license.
+See https://github.com/ultralytics/ultralytics and https://ultralytics.com/license.
+
+This repository intentionally excludes private datasets, trained weights,
+training outputs, IDE metadata, and unrelated experiment modules.

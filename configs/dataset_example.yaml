@@ -1,0 +1,11 @@
+# Example Ultralytics detection dataset config.
+# Replace paths and class names with your own dataset before training.
+
+path: /path/to/dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: class_0
+  1: class_1
